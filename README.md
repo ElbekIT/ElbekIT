@@ -1,98 +1,37 @@
+<!-- ==================== TOP BANNER ==================== -->
 <div align="center">
 
-# ELBEK (`@ElbekIT`)
-### Full-Stack Web Developer • Automation & Bots • Graphic Designer
+<img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1600&q=85" alt="Tech & Engineering Banner" width="100%" height="235" />
 
-<a href="https://github.com/ElbekIT">
-  <img src="https://img.shields.io/badge/GitHub-ElbekIT-111827?style=flat-square&logo=github&logoColor=38bdf8" alt="GitHub" />
-</a>
-<a href="https://t.me/elbekwep">
-  <img src="https://img.shields.io/badge/Telegram-@elbekwep-0284c7?style=flat-square&logo=telegram&logoColor=white" alt="Telegram" />
-</a>
-<a href="https://t.me/elbekdizayner">
-  <img src="https://img.shields.io/badge/Design-@elbekdizayner-0ea5e9?style=flat-square&logo=telegram&logoColor=white" alt="Design" />
-</a>
-<a href="https://www.youtube.com/@elbekgameruz/videos">
-  <img src="https://img.shields.io/badge/YouTube-@elbekgameruz-dc2626?style=flat-square&logo=youtube&logoColor=white" alt="YouTube" />
-</a>
+<br><br>
+
+<h1>⚡ ELBEK — FULL-STACK DEVELOPER, AUTOMATION & DESIGNER ⚡</h1>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=21&pause=1000&color=22D3EE&center=true&vCenter=true&width=780&lines=Building+modern+web+apps+%26+scalable+backends;Crafting+smart+automation%2C+bots+%26+custom+workflows;Designing+high-impact+posters%2C+logos+%26+visual+identities;Living+in+Uzbekistan+%7C+Shipping+real+projects+every+day" alt="Typing Animation" />
+
+<br><br>
+
+[![GitHub](https://img.shields.io/badge/GITHUB-ElbekIT-090d16?style=for-the-badge&logo=github&logoColor=22d3ee)](https://github.com/ElbekIT)
+[![Telegram](https://img.shields.io/badge/TELEGRAM-@elbekwep-0284c7?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/elbekwep)
+[![Design Channel](https://img.shields.io/badge/DESIGN-@elbekdizayner-0f172a?style=for-the-badge&logo=adobe-photoshop&logoColor=38bdf8)](https://t.me/elbekdizayner)
+[![YouTube](https://img.shields.io/badge/YOUTUBE-@elbekgameruz-dc2626?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@elbekgameruz/videos)
 
 </div>
 
----
-
-### ⚡ About & Focus
-
-<table>
-  <tr>
-    <td width="55%" valign="top">
-      <b>Who I Am</b><br><br>
-      Developer and graphic designer from <b>Uzbekistan</b> building practical web apps, automation tools, and visual identities.<br><br>
-      • <b>Web & Backend:</b> React, Node.js, Express, Python, Firebase<br>
-      • <b>Visual Design:</b> Logos, banners, posters & thumbnails in Photoshop<br>
-      • <b>Systems & Workflow:</b> Linux, CLI scripts & smart automation
-    </td>
-    <td width="45%" valign="top">
-      <b>What I'm Building</b><br><br>
-      • Fast, responsive web platforms & clean APIs<br>
-      • Practical automation scripts & bot workflows<br>
-      • Bold visual branding & UI polish<br>
-      • Continuous shipping & real-world problem solving
-    </td>
-  </tr>
-</table>
-
----
-
-### 🧰 Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,nodejs,express,python,js,html,css,firebase,mongodb,git,github,vscode,ps,figma,linux,ubuntu&perline=8" alt="Tech Stack" />
-</p>
-
-<details>
-<summary><b>View Stack by Category</b></summary>
 <br>
 
-| Area | Tools & Technologies |
-| :--- | :--- |
-| **Frontend** | React, JavaScript, HTML5, CSS3, Figma |
-| **Backend & DB** | Node.js, Express, Python, Firebase, MongoDB |
-| **Design** | Adobe Photoshop, Brand Identity, Thumbnails, Posters |
-| **Workflow** | Git, GitHub, VS Code, Linux, CLI Automation |
-
-</details>
-
 ---
 
-### 📊 GitHub Stats
+<!-- ==================== TERMINAL INTRO ==================== -->
+## 🖥️ System Identity & Mindset
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=ElbekIT&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight" alt="GitHub Stats" height="160" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ElbekIT&hide_border=true&theme=tokyonight" alt="GitHub Streak" height="160" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ElbekIT&layout=compact&hide_border=true&theme=tokyonight" alt="Top Languages" height="150" />
-</p>
-
-<details>
-<summary><b>🏆 Trophies</b></summary>
-<br>
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=ElbekIT&theme=radical&no-frame=true&column=4" alt="Trophies" />
-</p>
-</details>
-
----
-
-### 📡 Channels
-
-- **YouTube (`@elbekgameruz`):** Gaming, coding & tech content — [Channel](https://www.youtube.com/@elbekgameruz/videos)
-- **Telegram (`@elbekwep`):** Direct contact & collaborations — [Message](https://t.me/elbekwep)
-- **Design Channel (`@elbekdizayner`):** Graphic design & visual works — [Showcase](https://t.me/elbekdizayner)
-
-<div align="center">
-
-<sub><i>Built with focus • Uzbekistan</i></sub>
-
-</div>
+```text
+elbek@github:~$ fastfetch --profile
+----------------------------------------------------------------------
+OS         : Kali Linux / Custom Desktop & Mobile Automation Workflows
+Role       : Full-Stack Web Developer • Automation Engineer • Designer
+Location   : Uzbekistan 🇺🇿
+Core Stack : React • Node.js • Python • Firebase • MongoDB • Photoshop
+Focus      : Web Platforms • Bots & Automation • Visual Brand Craft
+Status     : Open to Collaborations, Builds & Creative Challenges
+----------------------------------------------------------------------
